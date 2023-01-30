@@ -1,0 +1,1 @@
+Copyright ©2023 [Cuongitl](https://t.me/Cuongitl) || Support: [Telegram group](https://t.me/python_bitget)
