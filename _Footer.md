@@ -1,1 +1,1 @@
-©2023. Built with ❤️ by [Cuongitl](https://t.me/Cuongitl) || Support: [Telegram group](https://t.me/python_bitget)
+©2023. Built with ❤️ by [Cuongitl](https://t.me/Cuongitl).
